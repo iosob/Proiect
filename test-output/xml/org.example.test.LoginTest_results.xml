@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="project"
+           tests="1"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="12.002">
+    <properties></properties>
+
+
+
+            <testcase
+                name="loginTest"
+                time="12.002"
+                classname="org.example.test.LoginTest">
+            </testcase>
+</testsuite>
